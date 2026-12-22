@@ -2,7 +2,13 @@
 
 **Version 1.6.1** — see [CHANGELOG.md](CHANGELOG.md) for what changed.
 
-[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/artzox)
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/artzox) [![YouTube: @artzoxs](https://img.shields.io/badge/YouTube-%40artzoxs-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@artzoxs)
+
+**New to CRT shaders? Watch the explanation first:**
+
+[<img src="https://img.youtube.com/vi/-ta_UzO0iwE/maxresdefault.jpg" alt="Video: CRT - Standalone - Reshade Shader - Explained" width="480">](https://youtu.be/-ta_UzO0iwE)
+
+[More videos](docs/videos.md)
 
 ## Getting Started
 

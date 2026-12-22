@@ -7,7 +7,7 @@
 <a href="https://www.youtube.com/watch?v=0ijGGfzQETQ"><img src="https://img.youtube.com/vi/0ijGGfzQETQ/maxresdefault.jpg" width="49%" alt="VIDEO 2 TITLE"></a>
 <a href="https://www.youtube.com/watch?v=FZjI6NrZYYM"><img src="https://img.youtube.com/vi/FZjI6NrZYYM/maxresdefault.jpg" width="49%" alt="VIDEO 3 TITLE"></a>
 
-[CRT - Standalone + Dead Cells - the scanline treatment in HDR](https://www.youtube.com/watch?v=0ijGGfzQETQ) · [CRT-Standalone + Film-Standalone + DLSS5 - Riven Remake in HDR](https://www.youtube.com/watch?v=FZjI6NrZYYM)
+[Dead Cells - the scanline treatment in HDR](https://www.youtube.com/watch?v=0ijGGfzQETQ) · [+ Film-Standalone + DLSS5 - Riven Remake in HDR](https://www.youtube.com/watch?v=FZjI6NrZYYM)
 
 ## More
 

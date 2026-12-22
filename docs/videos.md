@@ -1,8 +1,13 @@
 ## Videos
 
-[![CRT-Standalone explained](https://img.youtube.com/vi/-ta_UzO0iwE/maxresdefault.jpg)](https://www.youtube.com/watch?v=-ta_UzO0iwE)
+<a href="https://www.youtube.com/watch?v=-ta_UzO0iwE"><img src="https://img.youtube.com/vi/-ta_UzO0iwE/maxresdefault.jpg" width="100%" alt="CRT-Standalone explained"></a>
 
-[Watch on YouTube](https://www.youtube.com/watch?v=-ta_UzO0iwE)
+**CRT-Standalone explained** · [Watch on YouTube](https://www.youtube.com/watch?v=-ta_UzO0iwE)
+
+<a href="https://www.youtube.com/watch?v=0ijGGfzQETQ"><img src="https://img.youtube.com/vi/0ijGGfzQETQ/maxresdefault.jpg" width="49%" alt="VIDEO 2 TITLE"></a>
+<a href="https://www.youtube.com/watch?v=FZjI6NrZYYM"><img src="https://img.youtube.com/vi/FZjI6NrZYYM/maxresdefault.jpg" width="49%" alt="VIDEO 3 TITLE"></a>
+
+[VIDEO 2 TITLE](https://www.youtube.com/watch?v=0ijGGfzQETQ) · [VIDEO 3 TITLE](https://www.youtube.com/watch?v=FZjI6NrZYYM)
 
 ## More
 
